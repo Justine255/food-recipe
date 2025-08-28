@@ -23,8 +23,8 @@
   display: grid;
   grid-template-rows: 100px 1fr 30px;
   background-color: white;
-  height: 90%;
-  width: 70%;
+  height: 75%;
+  width: 60%;
   border-radius: 16px;
   box-shadow: 0px 0px 15px black;
   padding: 10px;
@@ -39,8 +39,33 @@ nav {
   padding-right: 90px;
   padding-left: 80px;
 }
+ul a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: hsl(317, 35%, 50%);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  font-family: "Playfair Display", serif;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+ul a:hover {
+  background-color: rgb(181, 121, 224);
+  color: rgb(240, 223, 255);
+  border: 2px solid rgb(181, 121, 224);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
 img {
   height: 130px;
+  width: 130px;
+  border-radius: 65px;
 }
 main {
   grid-row: 2 / 3;
@@ -53,7 +78,7 @@ main #main-div-1 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
+  /* text-align: center; */
   gap: 20px;
 }
 h1,
@@ -77,6 +102,36 @@ main #main-div-2 img {
   width: 80%;
   border-radius: 16px;
 }
+.icons {
+  display: flex;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.icon-symbol {
+  font-size: 24px;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-text {
+  font-size: 16px;
+}
+.heart {
+  color: rgb(181, 121, 224);
+  background-color: rgb(240, 223, 255);
+}
+.star {
+  color: rgb(249, 193, 89);
+  background-color: rgb(255, 234, 195);
+}
+
 footer {
   grid-row: 3 / 4;
 }
